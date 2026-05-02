@@ -1,0 +1,20 @@
+[
+  {
+    "model": "City Cruiser",
+    "manuf": "Trek",
+    "gear": "21-speed",
+    "gear_manuf": "Shimano",
+    "details": "A comfortable city bike.",
+    "size": "M",
+    "img_url": "images/city-cruiser.jpg"
+  },
+  {
+    "model": "Mountain Explorer",
+    "manuf": "Giant",
+    "gear": "18-speed",
+    "gear_manuf": "Shimano",
+    "details": "A mountain bike for trails.",
+    "size": "L",
+    "img_url": "images/mountain-explorer.jpg"
+  }
+]

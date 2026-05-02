@@ -1,4 +1,6 @@
-fetch("https://www.cc.puv.fi/~hmh/fed/fedApi/bikes/")
+/*fetch("https://www.cc.puv.fi/~hmh/fed/fedApi/bikes/")*/
+
+fetch("./data.json")
   .then((res) => res.json())
   .then((data) => {
     const container = document.getElementById("card-container");
