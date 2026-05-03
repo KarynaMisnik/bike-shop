@@ -16,5 +16,23 @@
     "details": "A mountain bike for trails.",
     "size": "L",
     "img_url": "images/mountain-explorer.jpg"
+  },
+  {
+    "model": "Gravel Adventurer",
+    "manuf": "Cannondale",
+    "gear": "11-speed",
+    "gear_manuf": "Shimano",
+    "details": "A versatile gravel bike for commuting and exploring unpaved roads.",
+    "size": "M",
+    "img_url": "images/gravel-adventurer.jpg"
+  },
+  {
+    "model": "Urban Classic",
+    "manuf": "Cube",
+    "gear": "8-speed",
+    "gear_manuf": "Shimano",
+    "details": "A practical city bike for everyday rides and urban commuting.",
+    "size": "L",
+    "img_url": "images/urban-classic.jpg"
   }
 ]
