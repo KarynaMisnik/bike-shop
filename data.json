@@ -34,5 +34,23 @@
     "details": "A practical city bike for everyday rides and urban commuting.",
     "size": "L",
     "img_url": "images/urban-classic.jpg"
+  },
+  {
+    "model": "Sunny Cruiser",
+    "manuf": "Cube",
+    "gear": "8-speed",
+    "gear_manuf": "Shimano",
+    "details": "A charming yellow city bike with a front basket, perfect for relaxed rides, daily errands, and sunny adventures.",
+    "size": "L",
+    "img_url": "images/sunny-cruiser.jpg"
+  },
+  {
+    "model": "Coastal Commuter",
+    "manuf": "Trek",
+    "gear": "9-speed",
+    "gear_manuf": "Shimano",
+    "details": "A stylish blue bike designed for comfortable city commutes, scenic coastal rides, and everyday adventures.",
+    "size": "M",
+    "img_url": "images/coastal-commuter.jpg"
   }
 ]
