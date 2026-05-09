@@ -1,5 +1,48 @@
 # Bike Shop
 
+A simple bicycle catalogue developed as part of a front-end development course at VAMK.
+
+## Features
+
+- Displays a collection of bicycles.
+- Opens an individual bicycle card with detailed specifications when selected.
+- Dynamically loads bicycle data from a local JSON file.
+
+## Learning Objectives
+
+- Fetching and processing JSON data using the Fetch API.
+- Dynamically rendering content with JavaScript.
+- DOM manipulation and event handling.
+- Displaying individual product details.
+- Structuring a basic front-end application.
+
+## Technologies
+
+- HTML
+- CSS
+- JavaScript
+- JSON
+
+## Project Structure
+
+```text
+bike-shop/
+├── images/
+├── data.json
+├── index.html
+├── main.js
+├── styles.css
+└── README.md
+```
+
+## Project Note
+
+The original assignment used an external API provided by VAMK. Since the API is no longer available, it has been replaced with a local JSON file and bicycle images sourced from Unsplash.
+
+## Image Credits
+
+Bicycle photographs are sourced from Unsplash. Individual photo credits are listed below.
+
 ## Image Credits
 
 - City Cruiser — Photo by [Carl Nenzen Loven](https://unsplash.com/@archduk3) on [Unsplash](https://unsplash.com/photos/white-road-bike-leaning-on-teal-wooden-wall-during-daytime-igKjieyjcko).
